@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: #cc0000;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  font-size: 18px;
+}
+
+.header span {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.filters select,
+.filters input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  flex: 1;
+}
+
+.filters select:focus,
+.filters input:focus {
+  border-color: #cc0000;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  font-size: 20px;
+  color: #888;
+  margin-top: 40px;
+}
+
+/* No Donors */
+.no-donors {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+  margin-top: 40px;
+}
+
+/* Donor Grid */
+.donor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Donor Card */
+.donor-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #cc0000;
+  transition: transform 0.2s;
+}
+
+.donor-card:hover {
+  transform: translateY(-4px);
+}
+
+.donor-card.unavailable {
+  border-left: 5px solid #aaa;
+  background-color: #fafafa;
+  opacity: 0.8;
+}
+
+.donor-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.donor-card p {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+/* Availability Text */
+.available {
+  color: green;
+  font-weight: bold;
+}
+
+.not-available {
+  color: red;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn-request {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-request:hover {
+  background-color: #aa0000;
+}
+
+.btn-requested {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background-color: #888;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: default;
+}
